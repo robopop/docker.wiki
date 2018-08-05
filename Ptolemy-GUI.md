@@ -16,7 +16,9 @@ Finaly, run:
 # Linux
 
 I would expect this to work:
+
 * `./docker-compose-up.sh -v --gui`
+
 Maybe it is necessary to add `-d localhost`.
 
 # Windows
