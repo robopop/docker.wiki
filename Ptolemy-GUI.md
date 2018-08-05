@@ -4,7 +4,7 @@ Some fiddling is required on OS/X to make the user interface of a Ptolemy instan
 
 In addition to Docker you need [X Window](https://www.x.org) server on the host. This documentation assumes [XQuartz](https://www.xquartz.org) is used.
 
-Then, we need to add an IP address that can be reached by Ptolemy. (The X Window server runs on the host, the Ptolemy software that acts as an X Window client runs in a Docker container. The client needs to be able to contact the server.) This IP address needs to be registered with the X Window server using the `xhost` command. The script `docker/robopop/osx-host.sh` can be used to arrange this. It also echoes the relevant IP address.
+Then, we need to add an IP address that can be reached by Ptolemy. (The X Window server runs on the host, the Ptolemy software that acts as an X Window client runs in a Docker container. The client needs to be able to contact the server.[<sup>[1]</sup>](#note-1)) This IP address needs to be registered with the X Window server using the `xhost` command. The script `docker/robopop/osx-host.sh` can be used to arrange this. It also echoes the relevant IP address.
 
 At this point is is possibly necessary to restart XQuarz, or even log off and log on again, to make the new configuration effective.
 
@@ -12,6 +12,10 @@ After that, execute the steps up to, but not including running `./docker-compose
 
 Finaly, run:
 * `./docker-compose-up.sh -v --gui -d "$(./osx-host.sh):0"`
+
+### Note
+
+<a name="note-1">[1]</a> [Access host (not vm) from inside container](https://forums.docker.com/t/access-host-not-vm-from-inside-container/11747)
 
 # Linux
 
