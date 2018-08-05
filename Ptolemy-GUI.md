@@ -1,4 +1,4 @@
-OS/X
+# OS/X
 
 Some fiddling is required on OS/X to make the user interface of a Ptolemy instance that is running within a Docker container appear on the display of the host. This page assumes that Docker is installed using the [Docker for Mac package](https://docs.docker.com/docker-for-mac).
 
