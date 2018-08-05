@@ -12,3 +12,12 @@ After that, execute the steps up to, but not including running `./docker-compose
 
 Finaly, run:
 * `./docker-compose-up.sh -v --gui -d "$(./osx-host.sh):0"`
+
+# Linux
+
+Simply run:
+* `./docker-compose-up.sh -v --gui
+
+# Windows
+
+_Not figured out yet_
