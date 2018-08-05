@@ -8,7 +8,7 @@ Then, we need to add an IP address that can be reached by Ptolemy. (The X Window
 
 At this point is is possibly necessary to restart XQuarz, or even log off and log on again, to make the new configuration effective.
 
-After that, execute the steps up to, but not including `docker-compose-up.sh`.
+After that, execute the steps up to, but not including running `./docker-compose-up.sh` in the [README](https://github.com/robopop/docker).
 
 Finaly, run:
 * `./docker-compose-up.sh -v --gui -d "$(./osx-host.sh):0"`
