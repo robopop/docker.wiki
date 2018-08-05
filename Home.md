@@ -5,3 +5,4 @@ The basic instructions for running the software are provided in the [Project REA
 To play around with the software, you will probably want to:
 * Use the [[Ptolemy GUI]]
 * [[Share a directory|Shared Directory]] on the host system with the docker containers to store Ptolemy models.
+* Use an [[Alternate Docker Repository]] or locally built container images.
