@@ -2,6 +2,8 @@ The ROBOpop software components are built around the [Ptolemy II](https://ptolem
 
 Note that, to expose the models created with Ptolemy outside its container, it is necessary to setup a [[Shared Directory]].
 
+An excellent user manual for Plolemy II is available as a PDF download: [System Design, Modeling, and Simulation using Ptolemy II](https://ptolemy.berkeley.edu/books/Systems)
+
 # OS/X
 
 Some fiddling is required on OS/X to make the user interface of a Ptolemy instance that is running within a Docker container appear on the display of the host. This page assumes that Docker is installed using the [Docker for Mac package](https://docs.docker.com/docker-for-mac).
