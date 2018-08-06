@@ -1,3 +1,7 @@
+The ROBOpop software components are built around the [Ptolemy II](https://ptolemy.berkeley.edu) framework. By default the integrated system is deployed as a collection of RESTful web services. To experiment, however, it is much more convenient to use the Ptolemy Graphical User Interface, than hand-crafting Ptolemy models in XML.
+
+Note that, to expose the models created with Ptolemy outside its container, it is necessary to setup a [[Shared Directory]].
+
 # OS/X
 
 Some fiddling is required on OS/X to make the user interface of a Ptolemy instance that is running within a Docker container appear on the display of the host. This page assumes that Docker is installed using the [Docker for Mac package](https://docs.docker.com/docker-for-mac).
