@@ -35,6 +35,7 @@ Maybe it is necessary to add `-d localhost`.
 
 _Not figured out yet_
 
+* Install [Git](https://git-scm.com/download), not only to clone the scripts, but also to get a decent Un*x shell to execute them.
 * Use [Xming](https://sourceforge.net/projects/xming) as an X server?
 * How to connect to the host?
 * Difference between Windows 10 ([Docker for Windows](https://www.docker.com/docker-windows) on Windows Hyper V) and earlier Windows versions ([Docker Toolbox](https://docs.docker.com/toolbox/toolbox_install_windows) on Oracle VM VirtualBox)
