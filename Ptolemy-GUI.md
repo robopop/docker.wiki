@@ -34,3 +34,7 @@ Maybe it is necessary to add `-d localhost`.
 # Windows
 
 _Not figured out yet_
+
+* Use [Xming](https://sourceforge.net/projects/xming) as an X server?
+* How to connect to the host?
+* Difference between Windows 10 ([Docker for Windows](https://www.docker.com/docker-windows) on Windows Hyper V) and earlier Windows versions ([Docker Toolbox](https://docs.docker.com/toolbox/toolbox_install_windows) on Oracle VM VirtualBox)
