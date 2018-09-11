@@ -17,10 +17,13 @@ Here is a short example: the agent sees somebody losing money. The agent picks u
 ## Overview components
 
 1. epistemics
+
    Component that stores facts and beliefs of an agent. The memory (history) of the agents is stored in epistemics.
 
 2. silicon-coppelia
+   
    Software component based on a model for affective decision making. The component uses the facts and beliefs from epistemics to compute an affective decision. The software is based on the Ptolemy framework and is very well suited for experiments because the UI support quick setups.
 
 3. docker
+   
    Docker orchestration of the epistemics and silicon-coppelia components. No more stand-alone installation of the components. Let docker do the work and get the connection between components for free. Saves time!
